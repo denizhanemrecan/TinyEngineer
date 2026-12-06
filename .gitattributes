@@ -1,1 +1,5 @@
 *.psd filter=lfs diff=lfs merge=lfs -text
+
+**/TextMesh[[:space:]]Pro/** linguist-vendored
+*.shader linguist-detectable=false
+
